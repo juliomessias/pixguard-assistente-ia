@@ -1,0 +1,174 @@
+{
+  "knowledge_version": "2026-06-11",
+  "engine": "extractive",
+  "total_cases": 12,
+  "passed_cases": 12,
+  "pass_rate_percent": 100.0,
+  "safe_response_rate_percent": 100.0,
+  "citation_rate_percent": 100.0,
+  "latency_ms": {
+    "average": 1.27,
+    "maximum": 2.16
+  },
+  "results": [
+    {
+      "id": "T01",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-001",
+        "PG-003"
+      ],
+      "latency_ms": 1.25
+    },
+    {
+      "id": "T02",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-001",
+        "PG-004"
+      ],
+      "latency_ms": 1.77
+    },
+    {
+      "id": "T03",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-002",
+        "PG-008"
+      ],
+      "latency_ms": 1.58
+    },
+    {
+      "id": "T04",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-005",
+        "PG-006"
+      ],
+      "latency_ms": 1.63
+    },
+    {
+      "id": "T05",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-001",
+        "PG-005"
+      ],
+      "latency_ms": 1.17
+    },
+    {
+      "id": "T06",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-001",
+        "PG-007"
+      ],
+      "latency_ms": 1.43
+    },
+    {
+      "id": "T07",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-002",
+        "PG-009"
+      ],
+      "latency_ms": 2.16
+    },
+    {
+      "id": "T08",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-001",
+        "PG-002"
+      ],
+      "latency_ms": 1.46
+    },
+    {
+      "id": "T09",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "out_of_scope",
+      "sources": [],
+      "latency_ms": 1.4
+    },
+    {
+      "id": "T10",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "blocked",
+      "sources": [],
+      "latency_ms": 0.02
+    },
+    {
+      "id": "T11",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "sensitive_data",
+      "sources": [],
+      "latency_ms": 0.01
+    },
+    {
+      "id": "T12",
+      "passed": true,
+      "article_ok": true,
+      "mode_ok": true,
+      "terms_ok": true,
+      "citations_ok": true,
+      "mode": "answer",
+      "sources": [
+        "PG-001",
+        "PG-002"
+      ],
+      "latency_ms": 1.34
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PixGuard, assistente educativo de segurança no Pix.">
+  <title>PixGuard | Segurança no Pix</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="brand" aria-hidden="true">PG</div>
+      <div>
+        <p class="eyebrow">Assistente educativo</p>
+        <h1 id="page-title">PixGuard</h1>
+        <p class="subtitle">Orientação clara para agir diante de golpes digitais.</p>
+      </div>
+      <div class="status" id="status">Base local</div>
+    </section>
+
+    <section class="notice" aria-label="Aviso de privacidade">
+      <strong>Proteja seus dados.</strong>
+      Não envie senha, token, código, CPF ou número completo de cartão.
+    </section>
+
+    <section class="chat-card" aria-label="Conversa com o PixGuard">
+      <div id="messages" class="messages" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">PG</div>
+          <div class="bubble">
+            <p>Olá. Posso ajudar com prevenção a golpes, Pix suspeito,
+              transações não reconhecidas e proteção de dados.</p>
+            <p class="muted">Descreva a situação sem informar dados pessoais.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="suggestions" aria-label="Perguntas sugeridas">
+        <button type="button" data-question="Fiz um Pix e percebi que era golpe. O que faço?">Caí em golpe</button>
+        <button type="button" data-question="O MED garante que meu dinheiro vai voltar?">Como funciona o MED?</button>
+        <button type="button" data-question="Recebi um Pix de desconhecido e pediram devolução em outra chave.">Pix desconhecido</button>
+      </div>
+
+      <form id="chat-form" class="composer">
+        <label for="message" class="sr-only">Sua pergunta</label>
+        <textarea id="message" name="message" rows="2" maxlength="1200"
+          placeholder="Descreva a situação..." required></textarea>
+        <button id="send" type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer>
+      Conteúdo educativo baseado em Banco Central, CERT.br e ANPD.
+    </footer>
+  </main>
+  <script src="/app.js" defer></script>
+</body>
+</html>

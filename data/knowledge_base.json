@@ -1,0 +1,285 @@
+{
+  "name": "Base de conhecimento PixGuard",
+  "version": "2026-06-11",
+  "disclaimer": "Conteúdo educativo. Consulte os canais oficiais da sua instituição e as fontes citadas.",
+  "articles": [
+    {
+      "id": "PG-001",
+      "title": "Reconhecer sinais de golpe",
+      "keywords": [
+        "golpe",
+        "urgência",
+        "ameaça",
+        "oferta boa demais",
+        "falso funcionário",
+        "engenharia social",
+        "desconfio",
+        "suspeito"
+      ],
+      "summary": "Golpistas exploram urgência, medo, autoridade e ofertas vantajosas para induzir ações rápidas.",
+      "steps": [
+        "Pare a interação e não aja sob pressão.",
+        "Confirme a história por outro canal, usando contato obtido no aplicativo ou site oficial.",
+        "Pesquise a situação e converse com alguém de confiança antes de transferir dinheiro.",
+        "Desconfie de pedidos de segredo, instalação de aplicativo ou compartilhamento de tela."
+      ],
+      "avoid": [
+        "Não clique em links recebidos para confirmar conta ou cadastro.",
+        "Não compartilhe senha, token, código de autenticação ou tela do celular."
+      ],
+      "limitations": "O agente não consegue confirmar a identidade de quem fez contato.",
+      "source": {
+        "organization": "CERT.br",
+        "title": "Golpes: Não se Deixe Enganar",
+        "url": "https://cartilha.cert.br/fasciculos/golpes-nao-se-deixe-enganar/"
+      }
+    },
+    {
+      "id": "PG-002",
+      "title": "Verificações antes de fazer um Pix",
+      "keywords": [
+        "antes do pix",
+        "vou fazer pix",
+        "qr code",
+        "chave pix",
+        "beneficiário",
+        "destinatário",
+        "transferir",
+        "pagamento"
+      ],
+      "summary": "Antes de confirmar um Pix, confira os dados exibidos, valide o pedido por canal confiável e não prossiga sob pressão.",
+      "steps": [
+        "Confira nome e instituição do recebedor mostrados na tela de confirmação.",
+        "Valide pedidos inesperados por outro canal, especialmente quando houver troca de número.",
+        "Digite você mesmo o endereço do site ou abra o aplicativo oficial.",
+        "Se o pedido envolver urgência, prêmio ou ameaça, interrompa e investigue."
+      ],
+      "avoid": [
+        "Não confirme transação sem revisar o destinatário e o valor.",
+        "Não use QR Code ou link recebido de origem não verificada."
+      ],
+      "limitations": "Uma tela aparentemente correta não prova, sozinha, que o negócio ou pedido é legítimo.",
+      "source": {
+        "organization": "Banco Central do Brasil",
+        "title": "Segurança no Pix",
+        "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix-seguranca"
+      }
+    },
+    {
+      "id": "PG-003",
+      "title": "Ações imediatas após cair em golpe",
+      "keywords": [
+        "caí em golpe",
+        "fiz pix",
+        "transferi dinheiro",
+        "fraude",
+        "dinheiro saiu",
+        "golpe pix",
+        "acabei de pagar",
+        "roubaram meu dinheiro"
+      ],
+      "summary": "Após uma fraude, rapidez e preservação de evidências aumentam a capacidade de resposta da instituição e das autoridades.",
+      "steps": [
+        "Contate imediatamente sua instituição financeira pelos canais oficiais.",
+        "Solicite a contestação da transação e pergunte sobre o Mecanismo Especial de Devolução quando o caso envolver Pix.",
+        "Guarde comprovantes, mensagens, perfis, números, horários e dados das transações.",
+        "Registre um boletim de ocorrência com as evidências disponíveis.",
+        "Troque senhas que possam ter sido expostas e encerre sessões desconhecidas."
+      ],
+      "avoid": [
+        "Não continue conversando com o golpista.",
+        "Não pague taxas para supostamente recuperar o dinheiro."
+      ],
+      "limitations": "Agir rapidamente não garante recuperação de valores.",
+      "source": {
+        "organization": "CERT.br",
+        "title": "Golpes: Caiu? Veja o que Fazer",
+        "url": "https://cartilha.cert.br/fasciculos/golpes-caiu-veja-o-que-fazer/"
+      }
+    },
+    {
+      "id": "PG-004",
+      "title": "Mecanismo Especial de Devolução do Pix",
+      "keywords": [
+        "med",
+        "mecanismo especial de devolução",
+        "devolver pix",
+        "recuperar pix",
+        "contestação pix",
+        "pix errado",
+        "arrependimento",
+        "desacordo comercial"
+      ],
+      "summary": "O MED é um mecanismo do Pix para tentar recuperar recursos em situações de fraude ou falha operacional, seguindo análise das instituições.",
+      "steps": [
+        "Contate sua instituição o mais rápido possível e peça a contestação.",
+        "Forneça as informações e evidências solicitadas pela instituição.",
+        "Acompanhe o protocolo pelos canais oficiais.",
+        "Mantenha o boletim de ocorrência e os comprovantes organizados."
+      ],
+      "avoid": [
+        "Não trate o MED como garantia de devolução.",
+        "Não use o MED para mero desacordo comercial, arrependimento ou Pix enviado por erro."
+      ],
+      "limitations": "A devolução depende da análise do caso e da existência de recursos. O pedido pode ser feito em até 80 dias, mas agir cedo é importante.",
+      "source": {
+        "organization": "Banco Central do Brasil",
+        "title": "O que é e como funciona o Mecanismo Especial de Devolução",
+        "url": "https://www.bcb.gov.br/meubc/faqs/p/o-que-e-e-como-funciona-o-mecanismo-especial-de-devolucao-med"
+      }
+    },
+    {
+      "id": "PG-005",
+      "title": "Compra ou transação não reconhecida",
+      "keywords": [
+        "compra não reconhecida",
+        "não reconheço compra",
+        "cartão clonado",
+        "lançamento desconhecido",
+        "transação indevida",
+        "fatura",
+        "cartão"
+      ],
+      "summary": "Uma transação desconhecida deve ser comunicada rapidamente à instituição emissora, usando canal oficial.",
+      "steps": [
+        "Bloqueie temporariamente o cartão pelo aplicativo oficial, quando essa função estiver disponível.",
+        "Contate a instituição e conteste a transação desconhecida.",
+        "Revise outras movimentações e dispositivos conectados.",
+        "Troque senhas comprometidas e registre ocorrência quando houver indício de fraude."
+      ],
+      "avoid": [
+        "Não envie foto do cartão, código de segurança ou senha para suposto atendente.",
+        "Não ligue para número fornecido na própria mensagem suspeita."
+      ],
+      "limitations": "Prazos e procedimentos de contestação variam conforme a instituição e o meio de pagamento.",
+      "source": {
+        "organization": "CERT.br",
+        "title": "Golpes: Caiu? Veja o que Fazer",
+        "url": "https://cartilha.cert.br/fasciculos/golpes-caiu-veja-o-que-fazer/"
+      }
+    },
+    {
+      "id": "PG-006",
+      "title": "Links falsos, senhas e códigos de autenticação",
+      "keywords": [
+        "link",
+        "senha",
+        "código",
+        "token",
+        "sms",
+        "whatsapp",
+        "phishing",
+        "site falso",
+        "atualizar cadastro",
+        "compartilhar tela"
+      ],
+      "summary": "Instituições não precisam que a pessoa revele senha, token ou código de autenticação para prestar atendimento.",
+      "steps": [
+        "Não informe o código recebido e não aprove uma solicitação que você não iniciou.",
+        "Feche o link e abra o aplicativo oficial diretamente.",
+        "Se já informou credenciais, troque as senhas e contate a instituição.",
+        "Revogue sessões ou dispositivos desconhecidos quando possível."
+      ],
+      "avoid": [
+        "Não instale aplicativo indicado por contato inesperado.",
+        "Não compartilhe a tela durante atendimento não solicitado."
+      ],
+      "limitations": "O PixGuard não analisa links nem confirma se uma página é autêntica.",
+      "source": {
+        "organization": "CERT.br",
+        "title": "Golpes: Não se Deixe Enganar",
+        "url": "https://cartilha.cert.br/fasciculos/golpes-nao-se-deixe-enganar/"
+      }
+    },
+    {
+      "id": "PG-007",
+      "title": "Celular perdido, furtado ou roubado",
+      "keywords": [
+        "celular roubado",
+        "celular furtado",
+        "perdi celular",
+        "telefone perdido",
+        "roubaram aparelho",
+        "aparelho"
+      ],
+      "summary": "Após perder o aparelho, é importante bloquear acessos e avisar instituições rapidamente.",
+      "steps": [
+        "Use outro dispositivo para trocar senhas importantes, começando por e-mail e serviços financeiros.",
+        "Contate as instituições pelos canais oficiais para bloquear acessos quando necessário.",
+        "Solicite o bloqueio da linha e do aparelho à operadora.",
+        "Use recursos oficiais de localização ou apagamento remoto, se já estavam configurados.",
+        "Registre boletim de ocorrência e monitore movimentações."
+      ],
+      "avoid": [
+        "Não tente recuperar o aparelho confrontando terceiros.",
+        "Não informe credenciais a quem disser ter encontrado o dispositivo."
+      ],
+      "limitations": "Os procedimentos exatos dependem do sistema operacional, operadora e instituição.",
+      "source": {
+        "organization": "CERT.br",
+        "title": "Golpes: Caiu? Veja o que Fazer",
+        "url": "https://cartilha.cert.br/fasciculos/golpes-caiu-veja-o-que-fazer/"
+      }
+    },
+    {
+      "id": "PG-008",
+      "title": "Pix recebido por engano",
+      "keywords": [
+        "recebi pix",
+        "pix por engano",
+        "devolver pix",
+        "pix desconhecido",
+        "dinheiro na conta",
+        "devolução"
+      ],
+      "summary": "Ao receber um Pix desconhecido, use a função de devolução da própria transação e evite transferir para uma chave indicada por mensagem.",
+      "steps": [
+        "Abra a transação recebida no aplicativo oficial.",
+        "Use a função de devolução vinculada ao Pix original, quando apropriado.",
+        "Em caso de dúvida ou pressão, contate sua instituição.",
+        "Guarde o registro da devolução."
+      ],
+      "avoid": [
+        "Não faça um novo Pix para chave enviada por terceiro.",
+        "Não devolva valor maior que o recebido."
+      ],
+      "limitations": "A interface e o procedimento podem variar entre instituições.",
+      "source": {
+        "organization": "Banco Central do Brasil",
+        "title": "Segurança no Pix",
+        "url": "https://www.bcb.gov.br/estabilidadefinanceira/pix-seguranca"
+      }
+    },
+    {
+      "id": "PG-009",
+      "title": "Suspeita de vazamento de dados",
+      "keywords": [
+        "vazamento",
+        "dados vazados",
+        "cpf exposto",
+        "documento exposto",
+        "dados pessoais",
+        "conta invadida",
+        "credenciais"
+      ],
+      "summary": "Após possível exposição de dados, reduza o risco trocando credenciais, ativando autenticação adicional e monitorando contas.",
+      "steps": [
+        "Troque senhas reutilizadas e use uma senha exclusiva para cada serviço.",
+        "Ative autenticação em dois fatores, preferencialmente por aplicativo quando disponível.",
+        "Monitore contas, cartões e avisos de acesso.",
+        "Contate as instituições afetadas por canais oficiais.",
+        "Registre evidências e comunicações relacionadas ao incidente."
+      ],
+      "avoid": [
+        "Não reutilize a senha exposta.",
+        "Não forneça dados adicionais a contatos que prometem corrigir o vazamento."
+      ],
+      "limitations": "O agente não verifica se ocorreu um vazamento nem monitora cadastros em nome da pessoa.",
+      "source": {
+        "organization": "Autoridade Nacional de Proteção de Dados",
+        "title": "Guia orientativo sobre segurança da informação",
+        "url": "https://www.gov.br/anpd/pt-br/documentos-e-publicacoes/guia-vf.pdf"
+      }
+    }
+  ]
+}

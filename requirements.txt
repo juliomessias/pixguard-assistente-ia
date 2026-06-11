@@ -1,0 +1,3 @@
+# O modo padrão usa apenas a biblioteca padrão do Python.
+# Para o modo generativo, instale o Ollama separadamente:
+# https://ollama.com/
